@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Shubham Rawat",
+        "role": "Full-Stack Developer",
+        "skills": "Unblocker, Python, React, React_Native, System_Design, Planning, ADK"
+    },
+    {
+        "name": "Urmil Lokhande",
+        "role": "Full-Stack Developer",
+        "skills": "Unblocker, Python, React, React_Native, System_Design, Planning, ADK"
+    },
+    {
+        "name": "Vaishnavi Chidgopkar",
+        "role": "Backend Developer",
+        "skills": "Nodejs, System_Design, Planning, ADK, Gemini_Enterprise"
+    },
+    {
+        "name": "Suhasini Chundari",
+        "role": "AI Developer",
+        "skills": "Python, ADK, AI"
+    },
+    {
+        "name": "Pratham Lokhande",
+        "role": "Backend Developer",
+        "skills": "Python, React_Native, ADK, Gemini_Enterprise"
+    },
+    {
+        "name": "Sanskriti Pandey",
+        "role": "Frontend Developer",
+        "skills": "React, React_Native, ADK, Gemini_Enterprise"
+    },
+    {
+        "name": "Harsh Panchal",
+        "role": "Full-Stack Developer",
+        "skills": "React, React_Native, ADK, Gemini_Enterprise"
+    },
+    {
+        "name": "Vimuktidata",
+        "role": "Senior Developer",
+        "skills": "Python, System_Design, Leadership"
+    }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "key": "EAG-10",
+    "summary": "Batch Task 2: Create Database",
+    "status": "To Do",
+    "type": "Task"
+  },
+  {
+    "key": "EAG-9",
+    "summary": "Batch Task 1: Setup Environment",
+    "status": "To Do",
+    "type": "Task"
+  },
+  {
+    "key": "EAG-8",
+    "summary": "Batch Task 2: Create Database",
+    "status": "To Do",
+    "type": "Task"
+  },
+  {
+    "key": "EAG-7",
+    "summary": "Batch Task 1: Setup Environment",
+    "status": "To Do",
+    "type": "Task"
+  },
+  {
+    "key": "EAG-6",
+    "summary": "Batch Task 2: Create Database",
+    "status": "To Do",
+    "type": "Task"
+  },
+  {
+    "key": "EAG-5",
+    "summary": "Batch Task 1: Setup Environment",
+    "status": "To Do",
+    "type": "Task"
+  },
+  {
+    "key": "EAG-4",
+    "summary": "\ud83c\udf89 DOCKER CLEANUP COMPLETE - Jira Multi-Agent System Ready!",
+    "status": "To Do",
+    "type": "Task"
+  },
+  {
+    "key": "EAG-3",
+    "summary": "\u2705 SYSTEM WORKING - Jira Multi-Agent AI System Operational",
+    "status": "To Do",
+    "type": "Task"
+  },
+  {
+    "key": "EAG-2",
+    "summary": "Self Management",
+    "status": "To Do",
+    "type": "Epic"
+  },
+  {
+    "key": "EAG-1",
+    "summary": "Create Agent for Jira Task creation",
+    "status": "To Do",
+    "type": "Task"
+  }
+]

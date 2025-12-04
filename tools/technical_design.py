@@ -3,15 +3,14 @@ Technical Design Tools
 """
 from typing import Dict
 
-def create_technical_design(task: dict) -> dict:
+def create_technical_design(task_title: str) -> dict:
     """
     Generates a technical design for a given task.
     """
-    title = task.get("refined_title", task.get("title", "Unknown Task"))
-    print(f"[Tool: create_technical_design] Creating technical design for: {title}")
+    print(f"[Tool: create_technical_design] Creating technical design for: {task_title}")
     
     return {
-        "task_title": title,
+        "task_title": task_title,
         "architecture": "Microservices",
         "components": ["API Gateway", "Auth Service", "Database"],
         "data_model": {

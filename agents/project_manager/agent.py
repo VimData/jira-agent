@@ -3,8 +3,10 @@ Project Manager Agent (ADK Compliant)
 """
 from google.adk.agents import LlmAgent
 import pathlib
-from tools.project_management import create_sprint_plan, sync_jira_sprint
-from tools.jira_tool import get_issue, search_issues, create_issue, update_issue
+from tools.project_management import create_sprint_plan
+from tools.jira_tool import (
+    get_issue, search_issues, get_epics, get_sprints, get_project_users, sync_sprint_to_jira
+)
 from agents.business_analyst import business_analyst_tool
 
 def create_project_manager_agent():
@@ -21,11 +23,12 @@ def create_project_manager_agent():
         instruction=instruction,
         tools=[
             create_sprint_plan, 
-            sync_jira_sprint,
+            sync_sprint_to_jira, # Batch Sync Tool
             get_issue,
             search_issues,
-            create_issue,
-            update_issue,
+            get_epics,
+            get_sprints,
+            get_project_users,
             business_analyst_tool
         ]
     )

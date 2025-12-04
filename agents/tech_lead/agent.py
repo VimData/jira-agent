@@ -4,7 +4,7 @@ Tech Lead Agent (ADK Compliant)
 from google.adk.agents import LlmAgent
 import pathlib
 from tools.technical_design import create_technical_design, review_code_quality
-from tools.jira_tool import get_issue, search_issues, update_issue
+from tools.jira_tool import get_issue, search_issues, get_epics, get_sprints, get_project_users
 
 def create_tech_lead_agent():
     """
@@ -23,7 +23,9 @@ def create_tech_lead_agent():
             review_code_quality,
             get_issue,
             search_issues,
-            update_issue
+            get_epics,
+            get_sprints,
+            get_project_users
         ]
     )
 

@@ -4,7 +4,7 @@ Business Analyst Agent (ADK Compliant)
 from google.adk.agents import LlmAgent
 import pathlib
 from tools.business_analysis import analyze_task
-from tools.jira_tool import get_issue, search_issues, create_issue, update_issue
+from tools.jira_tool import get_issue, search_issues, get_epics, get_sprints, get_project_users
 
 def create_business_analyst_agent():
     """
@@ -22,8 +22,9 @@ def create_business_analyst_agent():
             analyze_task,
             get_issue,
             search_issues,
-            create_issue,
-            update_issue
+            get_epics,
+            get_sprints,
+            get_project_users
         ]
     )
 
